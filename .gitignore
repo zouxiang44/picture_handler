@@ -1,0 +1,12 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+# Node / 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+# 其它
+.DS_Store
+*.log

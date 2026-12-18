@@ -1,0 +1,57 @@
+/* ============================================
+   晴空浅蓝 · 设计令牌（雾散 Dehaze Studio）
+   全站唯一的颜色 / 字体 / 圆角 / 动效来源；禁止硬编码色值
+   ============================================ */
+:root {
+  /* —— 背景层（由深到浅）—— */
+  --bg-0: #06090f;
+  --bg-1: #090f18;
+  --bg-2: #0c1420;
+  --bg-3: #101c2c;
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-strong: rgba(255, 255, 255, 0.065);
+  --surface-hover: rgba(56, 189, 248, 0.08);
+
+  /* —— 描边 —— */
+  --border: rgba(186, 230, 253, 0.10);
+  --border-strong: rgba(56, 189, 248, 0.28);
+  --border-focus: rgba(56, 189, 248, 0.75);
+
+  /* —— 文字 —— */
+  --text-1: #f0f9ff;
+  --text-2: rgba(186, 230, 253, 0.64);
+  --text-3: rgba(186, 230, 253, 0.36);
+
+  /* —— 主题色板 —— */
+  --aurora-1: #38bdf8;
+  --aurora-2: #0284c7;
+  --aurora-3: #bae6fd;
+  --amber: #fbbf24;
+  --emerald: #34d399;
+  --danger: #f87171;
+  --violet: #a78bfa;
+
+  /* —— 渐变与光晕 —— */
+  --grad-aurora: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+  --grad-text: linear-gradient(120deg, #e0f2fe 0%, #7dd3fc 55%, #38bdf8 100%);
+  --glow-sky: rgba(56, 189, 248, 0.18);
+  --glow-amber: rgba(251, 191, 36, 0.16);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-pop: 0 12px 48px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border);
+
+  /* —— 圆角 —— */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 22px;
+  --r-pill: 999px;
+
+  /* —— 字体 —— */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  --font-mono: Consolas, 'Cascadia Code', 'SFMono-Regular', monospace;
+
+  /* —— 动效 —— */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 0.16s;
+  --t-mid: 0.28s;
+}
